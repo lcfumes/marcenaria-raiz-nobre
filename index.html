@@ -96,8 +96,14 @@
       align-items: center; gap: 2rem;
     }
     .hero-logo { width: 144px; height: auto; }
-    .hero h1 { font-size: 2.5rem; font-weight: 700; letter-spacing: -0.02em; text-wrap: balance; }
-    .hero .subtitle { font-size: 1.25rem; color: var(--secondary); }
+    .hero h1 { font-size: clamp(1.65rem, 7.2vw, 3.75rem); font-weight: 700; letter-spacing: -0.02em; text-wrap: nowrap; white-space: nowrap; }
+    .hero .subtitle {
+      font-size: clamp(1.2rem, 4.8vw, 2.7rem);
+      color: var(--fg);
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      white-space: nowrap;
+    }
     .hero .desc { font-size: 1.125rem; color: var(--muted-fg); max-width: 448px; }
     .hero-buttons { display: flex; gap: 0.75rem; flex-wrap: wrap; justify-content: center; }
     .btn {
@@ -117,7 +123,7 @@
 
     @media (min-width: 768px) {
       .hero h1 { font-size: 3.75rem; }
-      .hero .subtitle { font-size: 1.5rem; }
+      .hero .subtitle { font-size: 2.45rem; }
       .hero-logo { width: 176px; }
     }
 
@@ -547,10 +553,10 @@
       <div class="hero-content">
         <img src="images/logo.png" alt="Raiz Nobre Marcenaria - Logo" class="hero-logo" />
         <div>
-          <h1 class="font-serif">Moveis feitos do seu jeito</h1>
-          <p class="subtitle font-serif">Com cuidado e compromisso</p>
+          <h1 class="font-serif">Moveis feitos do seu jeito,</h1>
+          <p class="subtitle font-serif">Com cuidado e compromisso.</p>
         </div>
-        <p class="desc">Moveis sob medida com qualidade, compromisso e atencao aos detalhes.</p>
+        <p class="desc">Sua casa merece o melhor</p>
         <div class="hero-buttons">
           <a href="https://www.instagram.com/raiznobremarcenaria/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
             <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
